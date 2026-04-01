@@ -1,0 +1,10 @@
+var name = "Deekshitha";
+var age = 18;
+var isStudent = true;
+var height = 5n;
+var address = null;
+console.log(typeof name);
+console.log(typeof age);
+console.log(typeof isStudent);
+console.log(typeof height);
+console.log(typeof address);
